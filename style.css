@@ -1,0 +1,26 @@
+h2 {
+    /* property:value */
+    color: crimson;
+}
+
+h5,
+h4 {
+    /* property:value */
+    color: blueviolet;
+}
+
+.class {
+    /* property:value */
+    color: #a98a00;
+}
+
+#id {
+    /* property:value */
+    color: gold;
+}
+
+* {
+    /* property:value */
+    color: aqua;
+    font-size: 40px;
+}
